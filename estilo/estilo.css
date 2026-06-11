@@ -1,0 +1,222 @@
+/*logo-taqueria*/
+.logo-taqueria{
+    background-color: black;
+}
+
+/*panel*/
+main{
+    color: brown;
+    background-color: rgb(255, 196, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;  
+    margin-left: -80px; 
+    font-size: 20px; 
+}
+
+/*seccion inicio*/
+#inicio{
+    background-color: rgb(0, 0, 0);
+}
+.carrusel{
+    widht: 500px;
+    height: 300px;
+    margin: auto;
+    position: relative;
+}
+
+.ima-inicio{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 50;
+    left: 0;
+    animation:correr 14s infinite;
+    opacity: 0;
+    margin-left: 100px;
+}
+
+@keyframes correr{
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    30% { opacity: 1; }
+    40% { opacity: 0; }
+}
+
+.contenedor{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+h2{
+    color: rgb(209, 163, 11);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    background-color: rgb(177, 11, 11);
+}
+
+.columna {
+    width: 30%;
+}
+.vision{
+    text-align: center;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    color: rgb(255, 196, 0);
+}
+.mision{
+    text-align: center;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    color: rgb(255, 196, 0);
+}
+
+/*seccion menu*/
+h1{
+    color: rgb(5, 47, 236);
+    background-color: rgb(255, 196, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h3{
+    color: rgb(255, 196, 0);
+    margin-left: 60px;
+}
+
+
+.productos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:55px;
+}
+ 
+.producto{
+background:#df0b0b;
+}
+
+.producto img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+.torta-pastor{
+    width: 70px;
+    height: 70px;
+}
+ 
+
+p{
+    color: rgb(255, 196, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 20px;
+}
+
+/*ubicación*/
+#ubicacion{
+    background-color: rgb(0, 0, 0);
+}
+
+/*opinión*/
+#opinion{
+   background-color: rgb(0, 0, 0);
+   color: rgb(255, 196, 0);
+} /* <- AQUÍ: Se corrigió el cierre de la llave principal de #opinion */
+
+#opinion h3{
+    margin-left: 580px;
+}
+#nom{
+    margin-left: 400px;
+}
+#apellidos{
+    margin-left: 400px;
+}
+
+#nombre{
+    margin-left: 400px;
+}
+#comen{
+    width: 500px;
+    height: 500px;
+    margin-left: 400px;
+}
+#comentario{
+    margin-left: 400px;
+}
+.mandar{
+   margin-left: 400px;
+}
+
+/*Galeria*/
+#galeria{
+    background-color: black;
+}
+
+/*pie de pagina*/
+.footer{
+    columns: 150px;
+    background-color: rgb(255, 196, 11);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+}
+.Numero-Telefono{
+    margin-left: 10px;
+    color: rgb(0, 0, 0);
+}
+.logo-inferior{
+    width: 150px;
+    margin-left: 405px;
+}
+.logo-facebook{
+    width: 150px;
+    margin-left: 380px;
+}
+
+/* ==========================================
+   FUNCIÓN RESPONSIVA (AGREGADA)
+   ========================================== */
+@media screen and (max-width: 768px) {
+    main {
+        margin-left: 0;
+    }
+    .contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+    .columna {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+    h3, p, .pastor {
+        margin-left: 0;
+        text-align: center;
+    }
+    #inicio img, #galeria img {
+        max-width: 90% !important;
+        height: auto !important;
+        margin: 10px auto;
+        display: block;
+    }
+    #nom, #apellidos, #nombre, #comentario, .mandar {
+        margin-left: 5% !important;
+        width: 90%;
+    }
+    #comen {
+        width: 90% !important;
+        height: 250px !important; /* Altura más cómoda para pantallas de celular */
+        margin-left: 5% !important;
+    }
+    #ubicacion iframe {
+        width: 90% !important;
+        height: 300px !important;
+    }
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+    .logo-inferior, .logo-facebook {
+        margin-left: 0;
+    }
+}

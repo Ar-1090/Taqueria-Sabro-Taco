@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sabro-Taco</title>
+        <link rel="stylesheet" href="estilo/estilo.css">
+    </head>
+    <body>
+        <!--logo-->
+        <div class="logo-taqueria">
+        <img src="ima-galeria/img-logo.jpeg" alt="" style="height: 100px; margin-left: 530px;">
+        </div>
+        <!--panel-->
+      <main>  
+         <div class="navegar">
+           <a href="#inicio">Inicio</a>
+           <a href="#menu">Menú</a>
+           <a href="#opinion">Opinión</a>
+           <a href="#ubicacion">Ubicación</a>
+           <a href="#galeria">Galeria</a>
+         </div>
+      </main>
+      
+      <!--seccion inicio-->
+     <div id="inicio">
+        <div class="carrusel"> 
+            <div class="ima-inicio"> 
+        <img src="fotos-inicio/img-pastor.jpeg" alt="" style=" height: 300px" width="300px">
+          <img src="fotos-inicio/img-promoción.jpeg" alt="" style="height: 300px;" width="300px">
+          <img src="fotos-inicio/img-quesadillas.jpeg" alt="" style="height: 300px;" width="220px">
+         <img src="fotos-inicio/img-tortas.jpeg" alt="" style= "height: 300px" width= "220px">
+         </div> 
+     </div>
+
+     <div class="contenedor">
+         <div class="columna">
+             <h2>Visión</h2>
+              <div class="vision"><p>"Ofrecer tacos de trompo auténticos, preparados al momento con carne de calidad, sazón tradicional y un trato cálido, para que cada cliente viva una experiencia deliciosa que lo haga sentir como en casa."
+              </p></div>
+         </div>
+         <div class="columna">
+                 <h2>Misión</h2>
+                 <div class="mision"><p>"Ser la taquería de referencia en nuestra comunidad durante los próximos 5 años, manteniendo el sabor artesanal del trompo, expandiéndonos con pequeños locales de barrio sin perder la esencia, y siendo reconocidos por nuestro buen servicio y amor por la taquiza."
+                 </p></div>
+         </div>
+     </div>
+
+     <!--seccion menu-->
+     <div id="menu">
+        <h1>Nuestros Productos</h1>
+ 
+    <h2>Tacos</h2>
+        <div class="productos">
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tacos/pastor.png" alt="">
+        <h3>Pastor</h3>
+        <p>$17 al 2x1</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tacos/tac-tripas.png" alt="">
+        <h3>Tripa</h3>
+        <p>$20</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tacos/tac-sirloin.png" alt="">
+        <h3>Sirloin</h3>
+        <p>$20</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tacos/tac-chistorra.png" alt="">
+        <h3>Chistorra</h3>
+        <p>$17</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tacos/tac-Ubre.png" alt="">
+        <h3>Ubre</h3>
+        <p>$17</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tacos/Campechano.png" alt="">
+        <h3>Campechano</h3>
+        <p>$17</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tacos/Chorizo.png" alt="">
+        <h3>Chorizo</h3>
+        <p>$17</p>
+    </div>
+ 
+</div>
+        <!--Sección de tortas-->
+         <h2>Tortas</h2>
+                 <div class="productos">
+
+            <div class="producto">
+        <img class="producto img" src="fotos-inicio/img-tortas.jpeg" alt="">
+        <h3>Pastor</h3>
+        <p>$50</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="producto img" src="fotos-tortas/foto-torta.png" alt="">
+        <h3>Asada</h3>
+        <p>$60</p>
+    </div>
+ 
+    <div class="producto">
+        <img class="torta-pastor" src="fotos-tortas/torta-sirloin.png" alt="">
+        <h3>Sirloin</h3>
+        <p>$75</p>
+    </div>
+ 
+</div>
+     
+     <!--seccion opinion-->
+             <div id="opinion">
+    <h1>Opinión</h1>
+    <h3>Deja tu comentario</h3>
+    
+    <form action="/enviar-comentario" method="POST">
+        <label id="nombre">Nombre(s):</label><br>
+        <input type="text" id="nombre" name="nombre"><br>
+        
+        <label id="apellidos">Apellidos:</label><br>
+        <input type="text" id="apellidos" name="apellido"><br>
+        
+        <label id="comen">Comentario:</label><br>
+        <textarea id="comen" name="comen" rows="4" cols="50"></textarea><br>
+        
+        <div class="mandar">
+            <input type="submit" value="Enviar">
+        </div>
+    </form>
+</div>
+
+             
+     
+             <!--ubicacion-->
+                 <div id="ubicacion"><h1>Ubicación</h1>
+                       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3796.401677840925!2d-92.9181923011403!3d17.913409585924683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85eddbbf50760563%3A0xbd8a216e5d30e6d0!2sTaquer%C3%ADa%20SABRO-TACO!5e0!3m2!1ses!2smx!4v1778031932716!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3796.273828547167!2d-92.91600472867836!3d17.919377749849897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85edda3b4a6ac8b1%3A0x6425121de9ada4d5!2sSabro%20-%20Taco!5e0!3m2!1ses!2smx!4v1778032351471!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                 </div>
+     
+                 <!--galeria-->
+                   <div id="galeria"><h1>Fotos</h1>
+                      <img src="ima-galeria/img-1.jpeg" alt="" style="height: 170px; width: 250px;">
+                       <img src="ima-galeria/img-3.jpeg" alt="" style="height: 170px; width: 250px;">
+                        <img src="ima-galeria/img-5.jpeg" alt="" style="height: 170px; width: 190px;">
+                         <img src="ima-galeria/img2.jpeg" alt= ""style="height: 170px; width: 190px;">
+                          <img src="ima-galeria/img4.jpeg" alt="" style="height: 170px; width: 190px;">
+                   </div>
+     
+                   <!--pie de pagina-->
+                           <footer>
+                            <div class="info footer">
+                                <div class="Numero-Telefono"><p1>Telefono: 9933893081</p1></div>
+                               <a href="https://www.facebook.com/share/1Q78kLwuzo/" target="_blank">
+                                <img src="ima-galeria/logo-facebook.webp" alt="" class="logo-facebook" width="150px">
+                                 </a>
+                                 <img src="slogan/slogan.png" alt="Mi logo" class="logo-inferior">
+                            </div>
+        </footer>
+    </body>  
+</html>
